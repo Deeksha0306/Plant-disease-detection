@@ -1,0 +1,79 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "symptoms": "Small dark water-soaked spots on leaves and fruits",
+    "prevention": "Use certified disease-free seeds, avoid overhead watering",
+    "treatment": "Apply copper-based bactericides; remove infected plants"
+  },
+  "Pepper__bell___healthy": {
+    "symptoms": "No visible disease",
+    "prevention": "Maintain proper irrigation and balanced nutrients",
+    "treatment": "No treatment required"
+  },
+
+  "Potato___Early_blight": {
+    "symptoms": "Brown spots with concentric rings on leaves",
+    "prevention": "Crop rotation and proper spacing",
+    "treatment": "Apply fungicides like chlorothalonil or mancozeb"
+  },
+  "Potato___Late_blight": {
+    "symptoms": "Dark, water-soaked lesions spreading rapidly",
+    "prevention": "Avoid excess moisture, ensure airflow",
+    "treatment": "Use fungicides like metalaxyl; remove infected plants"
+  },
+  "Potato___healthy": {
+    "symptoms": "Healthy green leaves",
+    "prevention": "Proper irrigation and soil care",
+    "treatment": "No treatment required"
+  },
+
+  "Tomato_Bacterial_spot": {
+    "symptoms": "Small dark spots on leaves and fruits",
+    "prevention": "Use disease-free seeds, avoid wet leaves",
+    "treatment": "Apply copper-based sprays"
+  },
+  "Tomato_Early_blight": {
+    "symptoms": "Target-like brown spots on leaves",
+    "prevention": "Crop rotation and pruning",
+    "treatment": "Use fungicides like mancozeb or chlorothalonil"
+  },
+  "Tomato_Late_blight": {
+    "symptoms": "Large dark lesions with white fungal growth",
+    "prevention": "Avoid high humidity and overcrowding",
+    "treatment": "Apply fungicides like chlorothalonil"
+  },
+  "Tomato_Leaf_Mold": {
+    "symptoms": "Yellow spots on top, mold underneath leaves",
+    "prevention": "Improve ventilation in crops",
+    "treatment": "Use appropriate fungicides"
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "symptoms": "Small circular spots with gray centers",
+    "prevention": "Remove infected leaves, avoid splashing water",
+    "treatment": "Apply fungicides regularly"
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "symptoms": "Yellow speckles, fine webbing on leaves",
+    "prevention": "Maintain humidity, spray water regularly",
+    "treatment": "Use neem oil or insecticidal soap"
+  },
+  "Tomato__Target_Spot": {
+    "symptoms": "Dark brown spots with concentric rings",
+    "prevention": "Crop rotation and sanitation",
+    "treatment": "Apply fungicides"
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "symptoms": "Yellowing and curling of leaves",
+    "prevention": "Control whiteflies, use resistant varieties",
+    "treatment": "Remove infected plants immediately"
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "symptoms": "Mottled green and yellow leaves",
+    "prevention": "Use resistant seeds, disinfect tools",
+    "treatment": "Remove infected plants"
+  },
+  "Tomato_healthy": {
+    "symptoms": "No disease symptoms",
+    "prevention": "Balanced nutrients and watering",
+    "treatment": "No treatment required"
+  }
+}

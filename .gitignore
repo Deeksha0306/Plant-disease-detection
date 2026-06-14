@@ -1,0 +1,15 @@
+backend/static
+backend/plant_disease_efficientnet_87acc_review2.keras
+backend/test.py
+backend/users.db
+.vscode
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+package-lock.json
+__pycache__/
+*.pyc
